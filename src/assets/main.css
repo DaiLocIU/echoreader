@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #1A1915;       /* Deep warm black (Background) */
+  --color-surface: #26241F;  /* Lighter card background */
+  --color-primary: #FFD700;  /* The "Gold" (Highlights/Buttons) */
+  --color-text-main: #EAEAEA;
+  --color-text-muted: #9CA3AF;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+}
